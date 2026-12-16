@@ -30,3 +30,4 @@ se muestra, usa «Abrir en una pestaña nueva».
 - Búsqueda Bing desde la página de inicio o la barra de direcciones.
 - Accesos rápidos y marcadores guardados localmente.
 - Tema claro/oscuro y atajos `Ctrl/⌘ + L` y `Ctrl/⌘ + T`.
+- Autor: Darklord523
